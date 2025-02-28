@@ -1,5 +1,3 @@
-# Arquitetura
-
 O SmartWalletInvest foi desenvolvido utilizando o framework Django aliado ao Django REST Framework (DRF), permitindo a criação de uma API RESTful robusta e escalável para a gestão de investimentos e dividendos. A seguir, descrevemos os principais componentes e como eles se relacionam.
 
 ## 1. Estrutura de Aplicações (Apps)
