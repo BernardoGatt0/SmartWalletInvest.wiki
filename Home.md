@@ -5,4 +5,4 @@ Esta Wiki tem como objetivo fornecer documentação detalhada sobre o SmartWalle
 ## Índice
 1. [Visão Geral do Projeto](https://github.com/BernardoGatt0/SmartWalletInvest/wiki/Vis%C3%A3o-Geral-do-Projeto)
 2. [Arquitetura](https://github.com/BernardoGatt0/SmartWalletInvest/wiki/Arquitetura)
-3. [Instalação e Configuração](https://github.com/BernardoGatt0/SmartWalletInvest/wiki/_new#instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o)
+3. [Instalação e Configuração](https://github.com/BernardoGatt0/SmartWalletInvest/wiki/Instala%C3%A7%C3%A3o-e-Configura%C3%A7%C3%A3o)
