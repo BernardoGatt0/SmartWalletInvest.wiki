@@ -1,5 +1,3 @@
-# Instalação e Configuração
-
 Esta seção detalha os passos necessários para instalar e configurar o **SmartWalletInvest** em seu ambiente de desenvolvimento e produção.
 
 ---
